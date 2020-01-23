@@ -8,4 +8,4 @@ You can navigate throw the wiki pages to get a better understanding of each clas
 1. [Robots](https://github.com/RaafatMarzuq/TheMazeOfRobotWaze2/wiki/Robots)
 2. [Fruits](https://github.com/RaafatMarzuq/TheMazeOfRobotWaze2/wiki/Fruits)
 3. [MyGameGUI](https://github.com/RaafatMarzuq/TheMazeOfRobotWaze2/wiki/MyGameGUI)
-4. [KML_Looger](https://github.com/RaafatMarzuq/TheMazeOfRobotWaze2/wiki/KML_Logger)
+4. [KML_Saver](https://github.com/RaafatMarzuq/TheMazeOfRobotWaze2/wiki/KML_Saver)

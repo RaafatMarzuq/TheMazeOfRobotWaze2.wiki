@@ -1,6 +1,6 @@
 **Welcome to the TheMazeOfRobotWaze2 wiki!**
 
-This project is part of our **Project Oriented Programming** course. (Assignment 3)
+This project is part of our **Project Oriented Programming** course. (Assignment 4)
 we used the graphs code from the previous assignment [ TheMazeOfWaze.Ex2](https://github.com/RaafatMarzuq/TheMazeOfWaze.Ex2) and its based on the code of the last assignment [TheMazeOfWaze3](https://github.com/RaafatMarzuq/TheMazeOfRobotsWaze)
 
 You can navigate throw the wiki pages to get a better understanding of each class and what it represent.
